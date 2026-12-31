@@ -397,10 +397,8 @@ a:hover {
 }
 
 .news h1 {
-  font-size: 2.5rem;
-  font-weight: 300;
-  line-height: 1.2;
-  margin-bottom: 24px;
+  font-size: 30px;  /* same as "About Me" */
+  margin-bottom: 10px;
 }
 
 .news-table {
