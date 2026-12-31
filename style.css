@@ -386,6 +386,10 @@ a:hover {
 }
 
 /* NEWS */
+.news-page {
+  background: none;  /* plain white, no grey */
+}
+
 .news {
   max-width: 900px;
   margin: 0 auto;
